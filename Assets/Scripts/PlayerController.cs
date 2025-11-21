@@ -80,10 +80,23 @@ public class PlayerController : MonoBehaviour
     {
         // Instantiate marble at camera position and shoot forward
         GameObject marbleInstance = Instantiate(marble, xrCamera.position + xrCamera.forward * 0.5f, Quaternion.identity);
+        marbleInstance.GetComponent<Projectile>().PlayerController = this;
         Rigidbody rb = marbleInstance.GetComponent<Rigidbody>();
         rb.AddForce(xrCamera.forward * 10f, ForceMode.Impulse); // Corrected method call
         ammoCount--;
         if (ammoCount == 0)
             Debug.Log("You Lose");
     }
+    public void GainAmmo(int amount)
+    {
+        ammoCount += amount;
+    }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Obstacle")) {
+            ammoCount -= 10;
+            Debug.Log("Hit Obstacle! Ammo -10");
+        }
+    }
+
 }

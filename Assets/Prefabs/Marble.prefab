@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Marble
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: ce8f07fe59a27e54a9a176b4f97f75ff, type: 3}
+      propertyPath: m_TagString
+      value: Marble
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: ce8f07fe59a27e54a9a176b4f97f75ff, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.2
@@ -86,6 +90,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: ce8f07fe59a27e54a9a176b4f97f75ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: -3665422710851661922}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: ce8f07fe59a27e54a9a176b4f97f75ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3758460033636119812}
   m_SourcePrefab: {fileID: 100100000, guid: ce8f07fe59a27e54a9a176b4f97f75ff, type: 3}
 --- !u!1 &757509665786052918 stripped
 GameObject:
@@ -140,3 +147,15 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3758460033636119812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757509665786052918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c99bf42a68be16479ccd1895e82337f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Projectile

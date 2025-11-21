@@ -1,7 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OccaSoftware.Altos.Editor", "OccaSoftware.Altos.Editor.csproj", "{55BF4768-705C-672C-1D9D-60DBF9C3AB2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OccaSoftware.Altos.Runtime", "OccaSoftware.Altos.Runtime.csproj", "{C02165FF-C574-D61F-B7F5-AB366B1580F1}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{BC871655-70B2-2C18-60AE-10C028028F2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{6AB35A33-1A04-4435-82F6-9CF15319F79A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{A3ED4789-62CE-B163-B766-948EE79A96F6}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.StarterAssets", "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj", "{3EF8CD2D-2563-6538-2629-A51CA2702A6C}"
 EndProject
@@ -11,6 +19,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolki
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Hands.Samples.VisualizerSample", "Unity.XR.Hands.Samples.VisualizerSample.csproj", "{E8278A5C-61EE-2C7B-9EA0-1C2750636035}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OccaSoftware.Altos.Demo", "OccaSoftware.Altos.Demo.csproj", "{5A3C77B8-4333-4963-3B78-D6FD0900C2C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor-firstpass", "Assembly-CSharp-Editor-firstpass.csproj", "{0CAEAD86-A27D-E095-01EB-51559B8B9C35}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OccaSoftware.Altos.Shaders", "OccaSoftware.Altos.Shaders.csproj", "{AD2A5B40-D64B-BE2D-CC0B-A0A1C780D623}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OccaSoftware.Altos.ShaderLibrary", "OccaSoftware.Altos.ShaderLibrary.csproj", "{3F58B9EB-1CB5-6598-B35A-BF9924C512AD}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.Hands.Editor", "Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj", "{EC42721E-02AA-18AC-EB57-C4DE6BF0D436}"
 EndProject
 Global
@@ -19,10 +35,26 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55BF4768-705C-672C-1D9D-60DBF9C3AB2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55BF4768-705C-672C-1D9D-60DBF9C3AB2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55BF4768-705C-672C-1D9D-60DBF9C3AB2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55BF4768-705C-672C-1D9D-60DBF9C3AB2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C02165FF-C574-D61F-B7F5-AB366B1580F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C02165FF-C574-D61F-B7F5-AB366B1580F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C02165FF-C574-D61F-B7F5-AB366B1580F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C02165FF-C574-D61F-B7F5-AB366B1580F1}.Release|Any CPU.Build.0 = Release|Any CPU
 		{BC871655-70B2-2C18-60AE-10C028028F2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{BC871655-70B2-2C18-60AE-10C028028F2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BC871655-70B2-2C18-60AE-10C028028F2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BC871655-70B2-2C18-60AE-10C028028F2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AB35A33-1A04-4435-82F6-9CF15319F79A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AB35A33-1A04-4435-82F6-9CF15319F79A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AB35A33-1A04-4435-82F6-9CF15319F79A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AB35A33-1A04-4435-82F6-9CF15319F79A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3ED4789-62CE-B163-B766-948EE79A96F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3ED4789-62CE-B163-B766-948EE79A96F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3ED4789-62CE-B163-B766-948EE79A96F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3ED4789-62CE-B163-B766-948EE79A96F6}.Release|Any CPU.Build.0 = Release|Any CPU
 		{3EF8CD2D-2563-6538-2629-A51CA2702A6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{3EF8CD2D-2563-6538-2629-A51CA2702A6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3EF8CD2D-2563-6538-2629-A51CA2702A6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -39,6 +71,22 @@ Global
 		{E8278A5C-61EE-2C7B-9EA0-1C2750636035}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E8278A5C-61EE-2C7B-9EA0-1C2750636035}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E8278A5C-61EE-2C7B-9EA0-1C2750636035}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A3C77B8-4333-4963-3B78-D6FD0900C2C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A3C77B8-4333-4963-3B78-D6FD0900C2C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A3C77B8-4333-4963-3B78-D6FD0900C2C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A3C77B8-4333-4963-3B78-D6FD0900C2C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CAEAD86-A27D-E095-01EB-51559B8B9C35}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CAEAD86-A27D-E095-01EB-51559B8B9C35}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CAEAD86-A27D-E095-01EB-51559B8B9C35}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CAEAD86-A27D-E095-01EB-51559B8B9C35}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD2A5B40-D64B-BE2D-CC0B-A0A1C780D623}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD2A5B40-D64B-BE2D-CC0B-A0A1C780D623}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD2A5B40-D64B-BE2D-CC0B-A0A1C780D623}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD2A5B40-D64B-BE2D-CC0B-A0A1C780D623}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F58B9EB-1CB5-6598-B35A-BF9924C512AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F58B9EB-1CB5-6598-B35A-BF9924C512AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F58B9EB-1CB5-6598-B35A-BF9924C512AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F58B9EB-1CB5-6598-B35A-BF9924C512AD}.Release|Any CPU.Build.0 = Release|Any CPU
 		{EC42721E-02AA-18AC-EB57-C4DE6BF0D436}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{EC42721E-02AA-18AC-EB57-C4DE6BF0D436}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC42721E-02AA-18AC-EB57-C4DE6BF0D436}.Release|Any CPU.ActiveCfg = Release|Any CPU
